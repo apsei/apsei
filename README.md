@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=06B6D4&center=true&vCenter=true&width=640&lines=i+started+at+a+nand+gate+and+went+too+far;tokenizers,+servers,+things+nobody+asked+for;go,+rust,+zig+and+questionable+decisions;currently+losing+to+unicode" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=06B6D4&center=true&vCenter=true&width=640&lines=doing+whatever;tokenizers,+servers,+cruds+and+saases;who+cares;go,+rust,+zig+c;i+play+osu;chudmaxxing;CUTE+GIRLS+DM+ME;(+D+O+N+O+T+.)" alt="typing" />
 </p>
 
 <p align="center"><img src="./terminal.svg" width="720" alt="terminal" /></p>
