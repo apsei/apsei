@@ -11,7 +11,7 @@
 ## stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,rust,zig,go,python,pytorch,postgres,kafka,docker,kubernetes,nix,linux&perline=6" alt="stack" />
+  <img src="https://skillicons.dev/icons?i=c,rust,zig,go,python,pytorch,postgres,kafka,docker,kubernetes,nix,linux&perline=6" alt="stak" />
 </p>
 
 <p align="center">
